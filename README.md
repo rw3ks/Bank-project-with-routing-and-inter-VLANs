@@ -27,7 +27,6 @@ This is a Cisco Packet Tracer network design for a bank with:
 ## 2. IP addressing and VLSM design
 
 Step 1: Choose the main network
--------------------------------
 
 We will use:
 

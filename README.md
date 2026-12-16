@@ -26,23 +26,17 @@ This is a Cisco Packet Tracer network design for a bank with:
 
 ## 2. IP addressing and VLSM design
 
-Step 1: Choose the main network
-
 We will use:
 
 BANK-WIDE NETWORK
 
 10.10.0.0/16
-============
 
 Subnet mask: 255.255.0.0
 
 This is the parent network for the entire bank.
 
 We will divide it into smaller networks using VLSM.
-
-Step 2: Allocate subnets to each office
-
 
 Each office will have three VLANs:
 
